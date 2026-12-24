@@ -30,7 +30,7 @@ As a core contributor on the consulting team, I led the data architecture specif
 ## 🏗️ Relational Data Architecture & Schema
 The synthetic operational dataset integrates **9 interrelated tables** joined via `Project_ID` (`PRJ-1001` to `PRJ-1030`) across four Business Units (`DIGITAL`, `ENERGY`, `INFRA`, `BUILDINGS`)[cite: 16, 17, 39]. All PII is pseudonymised (`EMP-0021` to `EMP-0099`) in line with Australian Privacy Principles[cite: 16, 22, 41, 42].
 
-![Dataset Relationship Flowchart](images/dataset_relationship_flowchart.svg)
+<img width="1211" height="780" alt="Dataset Relationship Flowchart" src="https://github.com/user-attachments/assets/cda8bc04-f10b-40e1-b323-83d955ef25b7" />
 
 | Table | Primary Key | Key Analytical Attributes | Operational Purpose |
 | :--- | :--- | :--- | :--- |
@@ -46,25 +46,14 @@ The synthetic operational dataset integrates **9 interrelated tables** joined vi
 
 ---
 
-## 📊 Power BI Executive Dashboards
+## 📊 Power BI Analytics — Finance Controller Dashboard
+As part of a wider multi-persona analytics suite (which also included companion views built by teammates for Project Managers and Regional Administrators), I designed and built the **Finance Controller Dashboard** to diagnose forecast variance, revenue leakage drivers, and overdue invoice risk across business units:
 
-### 1. Finance Controller Dashboard *(My Primary Visual Deliverable)*
-Evaluates forecast variance, revenue leakage drivers, and overdue invoice risk across business units[cite: 19, 20]:
-* **Key Insight:** Overall forecast error sits at **`18.92%` MAPE** (nearly double the `10%` target), driven primarily by manual forecasting in `DIGITAL` and `ENERGY`[cite: 19, 20]. Furthermore, **`61.58%` (`$6.54M`)** of the `$10.62M` total revenue leakage stems from preventable `DATA_QUALITY` errors[cite: 19, 20].
+<img width="1262" height="711" alt="Finance Controller" src="https://github.com/user-attachments/assets/f7a85123-39a3-4379-a3d7-2cfc67646411" />
 
-![Finance Controller Power BI Dashboard](images/finance_dashboard.png)
-
-### 2. Project Manager Dashboard
-Provides early-warning visibility into billing delays (`16` overdue Goods Receipts past the 3-day SLA) and projects scoring below the `65`-point Invoice Readiness threshold[cite: 18, 19]:
-
-![Project Manager Power BI Dashboard](images/pm_dashboard_clean.png)
-
-### 3. Regional Administrator Operations Dashboard
-Highlights intake bottlenecks—showing `GR-Post` requests spend **`40.4 hours` waiting** vs. `1.8 hours` active processing, and **Email intake accounts for `100%` of SLA breaches** while Jira achieves `100%` First-Time-Right[cite: 20, 21]:
-
-![Regional Administrator Power BI Dashboard](images/admin_dashboard_clean.png)
-
----
+* **Forecast Accuracy (`18.92%` MAPE vs. `10%` Target):** Reveals that overall forecast error is nearly double the target threshold, driven primarily by manual forecasting in the `DIGITAL` and `ENERGY` business units compared to `SAP-auto` entries.
+* **Revenue Leakage Attribution (`$10.62M` AUD):** Demonstrates that **`61.58%` (`$6.54M`)** of total de-bookings stem from preventable `DATA_QUALITY` errors, validating the need for automated intake validation gates.
+* **Invoice Ageing & Correction Risk (`23.33%` Correction Rate):** Flags high-age overdue accounts (such as `PRJ-1003` at `138` cumulative age days and `2` correction flags) to prioritize Days Sales Outstanding (DSO) recovery.
 
 ## 🏛️ Governance, RACI Matrix & Capability Enablement
 
@@ -96,14 +85,9 @@ Role-based learning pathways pair technical platform proficiency with behavioral
 
 ---
 
-## 🗺️ 12-Month Phased Implementation Roadmap
-![12-Month Transformation Roadmap](images/transformation_roadmap_clean.png)
-
----
-
 ## 🤝 Team & Acknowledgments
 Completed collaboratively as part of **BUSA8030 — Management of Data, Analytics and Change** at **Macquarie University**[cite: 13, 14]:
-* **Mukeshraj Dhayalan** — Appendix Data Architecture, Finance Visual KPI Dashboard, RACI & Capabilities Governance, Admin & Support Value Proposition
+* **Mukeshraj Dhayalan**
 * **Lukas Nathan Sutandi** — Co-Author & Consulting Team Member[cite: 13]
 * **Dheeraj Shankar** — Co-Author & Consulting Team Member[cite: 13]
 * **Arun Souri Sadineni** — Co-Author & Consulting Team Member[cite: 13]
@@ -114,5 +98,6 @@ Completed collaboratively as part of **BUSA8030 — Management of Data, Analytic
 ## 📄 Full Report & License
 * **Full Consulting Report:** Complete 31-page academic report available upon request.
 * **Copyright:** © 2026 Mukeshraj Dhayalan, Lukas Nathan Sutandi, Dheeraj Shankar, Arun Souri Sadineni, and Shirshak Shrestha. All rights reserved. Published for educational portfolio and showcase purposes only.
-![dataset_relationship_flowchart](https://github.com/user-attachments/assets/6eab923b-da62-4709-a402-ac9f467ca8af)
+
+
 
