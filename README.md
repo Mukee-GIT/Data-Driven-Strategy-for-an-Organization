@@ -86,7 +86,7 @@ Role-based learning pathways pair technical platform proficiency with behavioral
 ---
 
 ## 🤝 Team & Acknowledgments
-Completed collaboratively as part of **BUSA8030 — Management of Data, Analytics and Change** at **Macquarie University**:
+Completed collaboratively as part of **Final Semester Project** at **Macquarie University**:
 * **Mukeshraj Dhayalan**
 * **Lukas Nathan Sutandi** — Co-Author & Consulting Team Member
 * **Dheeraj Shankar** — Co-Author & Consulting Team Member
